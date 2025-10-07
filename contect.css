@@ -1,0 +1,42 @@
+    .contact-section {
+      background-color: #e6d48d; /* light coffee beige */
+      padding: 50px;
+      border-radius: 10px;
+      max-width: 700px;
+      margin: 40px auto;
+    }
+
+    .contact-section h2 {
+      font-weight: bold;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .form-control {
+      background-color: #fff;
+      border: none;
+      border-bottom: 3px solid #d0b861;
+      border-radius: 0;
+      box-shadow: none;
+    }
+
+    .form-control:focus {
+      border-color: #c49a3d;
+      box-shadow: none;
+    }
+
+    .btn-submit {
+      background-color: #4b2e1a;
+      color: white;
+      padding: 10px 30px;
+      border: none;
+    }
+
+    .btn-submit:hover {
+      background-color: #3a2214;
+    }
+
+    .contact-bg
+    {
+        background-color: #f5f5f5;
+    }

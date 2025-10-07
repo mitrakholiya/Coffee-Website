@@ -1,0 +1,373 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+.logo
+{
+    width: 100px;
+    height: 100px;
+    background-image: url(LOGO-1.png);
+    background-position:center;
+    background-size: contain;
+    background-repeat: no-repeat
+}
+.b1
+{
+    padding: 6px 30px;
+    text-decoration: none;
+    color: white;
+    background-color:#ff9925 ;
+    border-radius: 4px;
+    border: 2px solid transparent;
+
+}
+.c2
+{
+    color: #ff9925;
+}
+.c2:hover
+{
+    color: #ed8106;
+}
+.c1
+{
+    background-color: transparent !important;
+}
+.bg1
+{
+    background: linear-gradient(rgba(51, 33, 29, 0.7),rgba(51, 33, 29, 0.7)),url(main-back.jpg);
+    /* background-image: url(/img/carousel-1.jpg); */
+    background-position: center;
+    background-size: cover;
+}
+.bg-g1
+{
+        background-color: rgba(51, 33, 29, 0.7);
+}
+
+
+.text-hvr:hover{
+    color: #ff9925 !important;
+    border: 1px solid white;
+    border-radius: 4px;
+
+}
+.border1
+{
+    border: 1px solid transparent;
+}
+.border2:hover
+{
+    border: 1px solid white;
+}
+.but1:hover
+{
+    color: #ff9925 !important;
+    background-color: transparent;
+    border: 2px solid white ;
+}
+
+.c4
+{
+    background-color: #ff9925;
+}
+
+.c3
+{
+        color: #DA9F5B;
+}
+
+
+.title2
+{
+    font-size: 8rem;
+}
+
+.p2
+{
+    padding: 180px 0px;
+}
+
+
+/* section 1 */
+.p1
+{
+    padding: 120px 0px;
+}
+
+.hr
+{
+    width: 1px;
+    height: 100px;
+    border: 1px solid #DA9F5B;;
+}
+
+.main-containt h3
+{
+    color: #DA9F5B;
+}
+
+.main-containt h1
+{
+    color: #33211D;
+    font-size: 48px;
+}
+
+
+.button2
+{
+    padding: 8px 30px;
+    border: none;
+    background-color: #33211D;
+    color: white;
+}
+
+.color-dark
+{
+    color: #33211D;
+}
+.back-dark2
+{
+    background-color: #3f2e2a;
+}
+.back-dark
+{
+    background-color: #33211D;
+}
+.color-icon
+{
+    color: #DA9F5B;
+}
+
+
+
+/* |||||||||||section2|||||||||||| */
+
+.truck-icon
+{
+    color: #33211D;
+}
+.box
+{
+    width: 50px;
+    height: 50px;
+    background-color: #DA9F5B;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+/* |||||||||||section3|||||||||||| */
+
+.bg-g1
+{
+    background:linear-gradient(rgba(51,33,29,0.9), rgba(51,33,29,0.9)),url(hans-ripa-7vb8YRXPdOQ-unsplash.jpg);
+}
+
+.title3
+{
+    color: #DA9F5B;
+    font-size:64px;
+}
+
+.form-3
+{
+    padding: 15px 30px;
+    border: none;
+    border-radius: 0px;
+}
+.form-3:hover
+{
+    outline: 3px solid rgba(255, 255, 255, 0.7);
+}
+.btn-3
+{
+    padding: 15px 50px;
+    border: none;
+    width: 50% !important;
+    background-color: #DA9F5B;
+}
+.btn-3:hover
+{
+    background-color: #f4962a;
+    outline:3px solid rgba(255, 255, 255, 0.7);
+}
+
+/* |||||||||||section4|||||||||||| */
+
+.img-circle
+{
+    height: 50px;
+    width: 50px;
+    background-color: #DA9F5B;
+    position: absolute;
+    top: -2px;
+    right: -2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+    <!-- /* |||||||||||section5|||||||||||| */ -->
+.title-5
+{
+    font-size: 64px;
+}
+
+.input-5
+{
+    background-color: transparent;
+    margin: 20px 0px;
+    padding: 10px 0px;
+    border: 2px solid #f4962a;
+}
+
+.input-5:focus
+{
+    background-color: transparent;
+    outline: none;
+    padding-left: 20px;
+    border: 2px solid #DA9F5B;
+    color: white;
+}
+
+.button5
+{
+    background-color: #DA9F5B;
+}
+.button5:hover
+{
+    background-color: #c9863a;
+}
+
+
+
+.btn-l
+{
+    padding: 15px 0px;
+    width: 50%;
+    border: none;
+    background-color: #DA9F5B;
+}
+
+/* .copyright
+{} */
+
+.color-copy
+{
+    color: #ed8106;
+}
+
+.icon-box
+{
+    padding: 8px 15px;
+    margin: 0px 5px;
+}
+
+.back-dark-3
+{
+    background: linear-gradient(#33211dd3,#33211de6),url(hans-ripa-7vb8YRXPdOQ-unsplash.jpg);
+}
+
+.col ::placeholder
+{
+    color: white !important;
+    opacity: 1;
+    padding-left: 30px;
+}
+
+/* ||||||||||||||||||||||ABOUT US||||||||||||||||| */
+
+
+.bg2
+{
+    background-position:center;
+    background-size: cover;
+    background: linear-gradient(#33211dd7,#33211de4),url(hans-ripa-7vb8YRXPdOQ-unsplash.jpg);
+}
+
+
+/* ||||||||||||||||||Login||||||||||||||||||||||| */
+
+.color-login
+{
+    color: #c9863a;
+    font-weight: 700;
+}
+
+.btn-login
+{
+    background-color: #8c6436;
+    color: white;
+    border-radius: 0px;
+    padding: 8px 0px;
+    margin-top: 20px;
+}
+
+.btn-login:hover
+{
+    background-color: #db9443;
+    color: white;
+    border-radius: 0px;
+}
+
+
+/* Manu page button */
+
+.btn-coffee
+{
+    margin-top: 20px;
+    padding: 7px 0px;
+    background-color: #db9443;
+    color: white;
+}
+
+
+.btn-coffee:hover
+{
+    background-color: #db7807;
+    color: white;
+}
+
+.bg-coffee
+{
+    background-color: #f5b163d4;
+}
+
+/* Image card */
+
+.image-h
+{
+    height: 350px;
+    background-size:cover !important;
+    background-position: center;
+}
+
+
+
+/* |||||||||||Add-To-Card|||||||||| */
+ .total-box {
+      background-color: #d4910a;
+      color: white;
+      font-weight: bold;
+      padding: 10px;
+      text-align: right;
+    }
+
+
+/* |||||||||||Contact|||||||||| */
+
+    
+
+
+
+/* about us icon text */
+.fs-sort
+{
+    font-size: 15px;
+}

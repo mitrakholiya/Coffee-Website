@@ -1,0 +1,77 @@
+
+@media (min-width: 1400px) {
+    .container, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+        max-width: 1170px;
+    }
+}
+
+
+@media (min-width:1351px) {
+    .add-to 
+/* navBar card and login right side */
+    {
+        position: relative;
+        left: 20%;
+    }
+
+    .pading
+    /* Nav-Icon slide in left */
+    {
+        padding-left: 15%;
+    }
+.title
+{
+    left: -100px;
+}
+}
+
+
+@media (min-width:992px)and (max-width:1350px) {
+    .add-to {
+        position: relative;
+        left: 5%;
+    }
+    
+}
+
+@media ( min-width: 991px)
+{
+    .w3
+    /* Email and Button */
+    {
+    width:50% !important;
+    }
+
+    /* Menu page card */
+    .w-lg-100
+    {
+        width: 100% !important;
+    }
+
+}
+@media(max-width:992px)
+{
+    /* section4 cold coffe */
+.none1
+{
+    display: none;
+}
+}
+
+@media (max-width : 576px)
+{
+    .title2
+{
+    font-size: 5rem;
+}
+
+}
+
+@media (max-width : 380px)
+{
+    .title2
+{
+    font-size: 3rem;
+}
+
+}
